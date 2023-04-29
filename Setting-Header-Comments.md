@@ -1,0 +1,1 @@
+This page explains the use of the header comments and also displays the format that will be seen through out the scripts in this repository.
